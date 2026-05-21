@@ -1,4 +1,4 @@
-# Frontend Tutorial — Từ HTML cơ bản đến Vue 3 cho lập trình viên .NET / C#
+# Frontend Tutorial — Từ HTML cơ bản đến Vue 3
 
 > Lộ trình tự học **Frontend từ con số 0** đến mức xây dựng được một SPA Vue 3 hoàn chỉnh kết nối .NET API. Viết cho lập trình viên Backend đã quen C#/OOP nhưng chưa từng làm FE.
 
